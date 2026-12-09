@@ -342,6 +342,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Reve Image](https://reve.com/) - A model trained from the ground up to excel at prompt adherence, aesthetics, and typography.
 - [Magnific](https://www.magnific.com/) - AI-powered design tools including image generation, background removal, and creative templates.
 - [FigureLabs](https://www.figurelabs.ai/) - An AI tool for generating publication-ready scientific figures in vector format from text descriptions or sketches.
+- [Pixmint](https://pixmint.ai/) - Browser-based multi-model AI photo editor and video workspace (GPT Image 2.6, Nano Banana 2, Seedream 5.5, HappyWan) focused on face preservation, reusable character sheets, and native transparent PNGs.
 
 ### Graphic design
 
